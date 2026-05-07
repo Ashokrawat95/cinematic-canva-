@@ -1,0 +1,16 @@
+{
+  "name": "cinematic-canvas-pro",
+  "version": "1.0.0",
+  "description": "Advanced movie browsing application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["movie", "imdb", "browser"],
+  "author": "",
+  "license": "ISC"
+}</content>
+<parameter name="filePath">c:\Users\Hp\OneDrive\Desktop\coding\Major\package.json

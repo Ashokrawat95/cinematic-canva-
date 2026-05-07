@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematic Canvas Pro</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>🎬 Cinematic Canvas Pro</h1>
+      <p class="tagline">Advanced movie browsing with search, trending picks, filters, and details.</p>
+    </div>
+    <button id="themeToggle" class="theme-toggle">Dark Mode</button>
+  </header>
+
+  <section class="search-area">
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="Search movies, shows, actors...">
+      <button id="searchButton" type="button">Search</button>
+    </div>
+
+    <div class="filter-tags" id="filterTags">
+      <button class="tag active" data-query="avengers">Avengers</button>
+      <button class="tag" data-query="spider-man">Spider-Man</button>
+      <button class="tag" data-query="harry potter">Fantasy</button>
+      <button class="tag" data-query="inception">Mystery</button>
+      <button class="tag" data-query="matrix">Sci-Fi</button>
+    </div>
+  </section>
+
+  <section id="hero" class="hero-card">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div>
+        <p class="eyebrow">Featured Pick</p>
+        <h2 id="heroTitle">Loading featured movie...</h2>
+        <p id="heroDescription" class="hero-description">Search a movie to explore dynamic movie cards, trending highlights, and rich details.</p>
+      </div>
+      <button id="heroAction" class="primary-btn">View Trending</button>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-heading">
+      <h2>🔥 Trending</h2>
+      <p>Swipe for top picks & popular titles.</p>
+    </div>
+    <div id="trending" class="scroll-row"></div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-heading">
+      <h2>🎥 All Movies</h2>
+      <p>Explore the latest search results in a responsive grid.</p>
+    </div>
+    <div id="movieGrid" class="movie-grid"></div>
+  </section>
+
+  <div id="movieModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="closeModal" class="modal-close" aria-label="Close details">×</button>
+      <img id="modalPoster" src="" alt="Movie poster" class="modal-poster">
+      <div class="modal-content">
+        <button id="closeModalAlt" class="modal-close-alt" aria-label="Close">✕</button>
+        <h2 id="modalTitle">Movie Title</h2>
+        <p id="modalMeta" class="modal-meta"></p>
+        <div id="modalOverview" class="modal-overview"></div>
+        <div class="modal-tags" id="modalTags"></div>
+        <div id="downloadBtn" class="download-btn"></div>
+        <div id="relatedMoviesSection"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js.js" defer></script>
+</body>
+</html>
